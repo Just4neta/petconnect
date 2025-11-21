@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091715216787",
+    "project_id": "petconnect-a1bbf",
+    "storage_bucket": "petconnect-a1bbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091715216787:android:72c9dd7405cfe71c73e466",
+        "android_client_info": {
+          "package_name": "com.petsitter.petconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQbSqoycWX8OySU1N4E4yYwSNVMIOuubE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
